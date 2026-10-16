@@ -1,4 +1,4 @@
-> **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS-Wearable Index](https://github.com/Explore-In-HMOS-Wearable/hmos-index).
+> **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
 
 # Serenity - Rain & Relaxation Sounds
 A peaceful HarmonyOS ArkTS application that plays ambient nature sounds for relaxation and focus. Features beautiful animations, background playback, and a clean, intuitive interface. Perfect for meditation, sleep, or concentration.
